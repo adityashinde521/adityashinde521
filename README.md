@@ -61,5 +61,8 @@
 </p>
 
 ---
+  <img src="https://komarev.com/ghpvc/?username=adityashinde521&color=blueviolet&style=for-the-badge&label=Profile+Views"/>
+
+---
 
 ✨ *“Clean code is not just about fewer bugs, it’s about being proud of the work you deliver.”*  
