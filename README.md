@@ -8,7 +8,7 @@
 
 ### 🌟 About Me  
 - 💻 **Software Developer @ D2K Technologies**  
-- 📌 2+ years of experience in **Full-Stack Development**  
+- 📌 3 years of experience in **Full-Stack Development**  
 - ⚡ Focused on **Angular, .NET Core, SQL Server, Azure & Docker**  
 - 🔐 Advocate of **secure coding, SOLID principles, and clean architecture**  
 - 🚀 Passionate about building **scalable & impactful solutions**  
