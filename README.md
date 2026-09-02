@@ -7,7 +7,7 @@
 ---
 
 ### 🌟 About Me  
-- 💻 **Software Developer @ D2K Technologies**  
+- 💻 **Software Developer @ D2K Technologies (ICRA Analytics)**  
 - 📌 3 years of experience in **Full-Stack Development**  
 - ⚡ Focused on **Angular, .NET Core, SQL Server, Azure & Docker**  
 - 🔐 Advocate of **secure coding, SOLID principles, and clean architecture**  
@@ -41,14 +41,6 @@
 - ☁️ Microsoft Certified: **Azure Fundamentals (AZ-900)**  
 - 🔐 Microsoft Certified: **Security, Compliance, Identity Fundamentals (SC-900)**  
 
----
-
-### 📈 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityashinde521&show_icons=true&theme=radical" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityashinde521&layout=compact&theme=radical&hide=html" height="160"/>
-</p>
 
 ---
 
